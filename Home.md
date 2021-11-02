@@ -27,7 +27,7 @@ The last step of CBASS seeks to partition a group of events having homogeneous s
 
 where <img src="https://render.githubusercontent.com/render/math?math=d_{CC}"> is the Mahalanobis distance between centroids above and under threshold and <img src="https://render.githubusercontent.com/render/math?math=N_{low}"> and <img src="https://render.githubusercontent.com/render/math?math=N_{up}"> are the number of events under and above threshold. <img src="https://render.githubusercontent.com/render/math?math=T"> can be thought of as an analog of the student _t_ statistics in multidimensional spaces. Here, searches of the value of <img src="https://render.githubusercontent.com/render/math?math=s(i)"> maximizing <img src="https://render.githubusercontent.com/render/math?math=T"> are implemented using the simplex method (Matlab function ```fminsearch```). 
 
-## Appendix Generation of surrogate data
+## Appendix - Generation of surrogate data
 To estimate chance level for event detection, CBASS generates surrogate data having the same covariance matrix and the same spectral density in each channel as the original signal. The LFP is first decomposed into principal components (Matlab function ```pca```). We then compute the Fourier transform of each principal component (Matlab function ```fft```). The phase of the transform of each principal component is then randomized and a real signal is reconstituted using the inverse Fourier transform (Matlab function ```ifft```). Finally phase randomized principal components are remixed using the principal components loading. This procedure preserves LFP statistics while randomizing spatio-temporal patterns of propagation across channels (Fig. 8. Surrogate Data). 
 
 # Validation
