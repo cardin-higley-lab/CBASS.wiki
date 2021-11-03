@@ -1,6 +1,6 @@
 # CBASS - Method description
 
-**Waring**: Equations will not be visible on a dark background.
+**Warning**: Equations will not be visible on a dark background.
 
 LFP power often increases in a specific frequency band during specific events or behavioral states. For example, in the visual cortex of mouse, beta (15-30Hz) increases during visual stimulation while gamma (30-80Hz) increases during running (Fig. 1). 
 
