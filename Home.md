@@ -1,6 +1,7 @@
 # CBASS - Method description
 
-Perrenoud, W., Fonseca, A.H.O., Airhart, A., Bonanno, J., Mao, R., and Cardin, J.A. (2021)  **bioRxiv link coming soon!**
+# Perrenoud, W., Fonseca, A.H.O., Airhart, A., Bonanno, J., Mao, R., and Cardin, J.A. (2021)  **bioRxiv link coming soon!**
+
 
 **Warning**: Equations will not be visible on a dark background.
 
