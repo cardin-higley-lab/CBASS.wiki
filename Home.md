@@ -1,7 +1,7 @@
 # CBASS - Method description
  
 Perrenoud, Q., Fonseca, A.H.O., Airhart, A., Bonanno, J., Mao, R., and Cardin, J.A. (_bioRxiv_, 2022)  
-https://www.biorxiv.org/content/10.1101/2022.05.13.491832v1
+https://www.biorxiv.org/content/10.1101/2022.05.13.491832v2
 
 
 
